@@ -1,4 +1,4 @@
-This matlab program generates demonstration movies of NMR free evolution (Bloch evolution).
+Matlab program generates demonstration movies of NMR free evolution (Bloch evolution).
 Movies:
 ### Movie 0
 0 pertubation / evolution (initially without relaxation, then turning on T2, finally turning on T1)
