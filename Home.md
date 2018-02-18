@@ -1,15 +1,17 @@
 This matlab program generates demonstration movies of NMR free evolution (Bloch evolution).
 Movies:
-0 pertubation, eveolution (initially without relaxation, then turning on T2, finally turning on T1)
+0 pertubation / evolution (initially without relaxation, then turning on T2, finally turning on T1)
 
-1 90deg Evolution
+1 90 pulse / Evolution
 
-2 Inversion_short time_Recovery
+1 30 pulse / Evolution
 
-3 Inversion_detection (nothing to detect)
+2 Inversion / short time / Recovery
 
-4 Inversion_short time_Recovery
+3 Inversion / detection (nothing to detect)
 
-5 Inversion_medium time_Recovery
+4 Inversion / short time / Recovery
 
-6 Inversion_long time_Recovery
+5 Inversion / medium time / Recovery
+
+6 Inversion / long time / Recovery
