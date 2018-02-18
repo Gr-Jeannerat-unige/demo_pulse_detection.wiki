@@ -7,12 +7,10 @@ Movies:
 ### [Movie 2](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_2.avi)
 30 pulse / Evolution
 ### [Movie 3](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_3.avi)
-Inversion / short time / Recovery
-### [Movie 4](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_4.avi)
 Inversion / detection (nothing to detect)
-### [Movie 5](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_5.avi)
+### [Movie 4](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_4.avi)
 Inversion / short time / Recovery
-### [Movie 6](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_6.avi)
+### [Movie 5](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_5.avi)
 Inversion / medium time / Recovery
-
-6 Inversion / long time / Recovery
+### [Movie 6](https://github.com/Gr-Jeannerat-unige/demo_pulse_detection/blob/master/mov_6.avi)
+Inversion / long time / Recovery
